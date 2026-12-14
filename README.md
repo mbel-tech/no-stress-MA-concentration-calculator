@@ -1,5 +1,7 @@
 # no-stress-MA-concentration-calculator
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 A plug-and-play desktop app (and a browser-only web version) that computes
 tissue monoamine concentrations from HPLC peak areas, using a DHBA internal
 standard and an external standard dilution series. It is a port of
@@ -22,6 +24,10 @@ run.
 
 Both share the exact same calculation engine and config schema &mdash; a
 constants file downloaded from one can be loaded into the other.
+
+<p align="center">
+<img src="docs/images/web-version.png" alt="The web version's Results tab after loading the example data: a table of 5-HT, 5-HIAA, DA, DOPAC, NE and MHPG concentrations in ng/mg protein, with their ratios, for samples A1 and A2" width="720">
+</p>
 
 ## What it computes
 
